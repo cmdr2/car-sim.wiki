@@ -48,8 +48,6 @@ As the tire wears out, its ability to provide grip diminishes. The model uses a 
 
 ---
 
-### Placeholder: Other Aspects of Tire Modeling
+### Other Aspects of Tire Modeling
 
-- [Torque and Slip Conditions](#)
-- [Load Sensitivity](#)
-- [Suspension and Load Transfer](#)
+- [[Tire Force Calculation]]

@@ -1,5 +1,3 @@
-# Tire Friction Calculation
-
 The effective friction for a tire in this model is determined by various physical and environmental factors. These factors are combined to create a friction multiplier that is applied to the vertical load to calculate the tire's total grip. Below are the key aspects considered when determining the tire friction, with simple explanations and formulas where needed.
 
 ### 1. **Tire Material and Road Surface**
